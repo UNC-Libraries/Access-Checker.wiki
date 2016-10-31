@@ -1,0 +1,5 @@
+Welcome to the Ebook-Access-Checker wiki!
+
+Here's where I'll document any specifics of how the Checker logic works that may be helpful to know. 
+
+[[SpringerLink access checker logic]]
