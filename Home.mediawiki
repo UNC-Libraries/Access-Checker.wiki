@@ -1,6 +1,4 @@
-[[Installation and use]]
-
-This script can currently check for access problems for the following platforms/vendors (so far): 
+This script can currently check for access for the following platforms/vendors (so far): 
 * Alexander Street Press
 ** Ebooks as well as streaming media titles
 * Apabi
@@ -26,3 +24,14 @@ This script can currently check for access problems for the following platforms/
 * Wiley Online Library
 
 
+
+The script can check for some other special issues on certain platforms:
+* Endeca
+** Checks whether a record is present in the catalog
+** This will only be possibly useful to other TRLN libraries
+* Nineteenth Century Collections Online
+** Check for presence of "Related Volumes" section on an ebook landing page
+** Run on serials titles to prepare reports to send to vendor
+* Sabin Americana
+** Check for presence of "Other Volumes" link/section
+** Run on serials/multivolume monograph titles to prepare reports to send to vendor
