@@ -1,5 +1,28 @@
-Welcome to the Ebook-Access-Checker wiki!
+[[Installation and use]]
 
-Here's where I'll document any specifics of how the Checker logic works that may be helpful to know. 
+This script can currently check for access problems for the following platforms/vendors (so far): 
+* Alexander Street Press
+** Ebooks as well as streaming media titles
+* Apabi
+* Cambridge University Press (including Cambridge Histories Online)
+* Columbia International Affairs Online
+* Criterion on Demand (streaming video platform)
+* Duke University Press ebooks (on HighWire platform)
+* Early American Imprints (Readex)
+** '''Use of this is not recommended''' unless you have a very small set of titles to check. Readex blocked the IP of the staff member who was running the checker across the collection and complained --- that's the first time this had happened. They said their tech staff would be willing to work with me to develop a method for checking that wouldn't raise flags on their end, but that has been low on my to-do list. 
+* Ebrary
+* EBSCOhost eBook Collection
+* FMG Films on Demand (streaming video platform)
+* Kanopy Streaming Video
+* LIterature ONline - LION (Proquest)
+* SAGE Knowledge
+* SAGE Research Methods Online 
+* ScienceDirect ebooks (Elsevier)
+* SerialsSolutions
+* SpringerLink 
+** [[SpringerLink access checker logic|Details on access checker logic]]
+* University Press (inc. Oxford) Scholarship Online
+* Wright American Fiction
+* Wiley Online Library
 
-[[SpringerLink access checker logic]]
+
