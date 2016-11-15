@@ -4,7 +4,9 @@ This script can currently check for access for the following platforms/vendors (
 * Apabi
 * Cambridge University Press (including Cambridge Histories Online)
 * Columbia International Affairs Online
+* CRCnetBase ebooks
 * Criterion on Demand (streaming video platform)
+** NOTE: My library no longer subscribes to this service, so I cannot vouch that this checker logic is up-to-date.
 * Duke University Press ebooks (on HighWire platform)
 * Early American Imprints (Readex)
 ** '''Use of this is not recommended''' unless you have a very small set of titles to check. Readex blocked the IP of the staff member who was running the checker across the collection and complained --- that's the first time this had happened. They said their tech staff would be willing to work with me to develop a method for checking that wouldn't raise flags on their end, but that has been low on my to-do list. 
