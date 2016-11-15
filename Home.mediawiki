@@ -21,6 +21,7 @@ This script can currently check for access for the following platforms/vendors (
 * SerialsSolutions
 * SpringerLink 
 ** [[SpringerLink access checker logic|Details on access checker logic]]
+* Taylor & Francis ebooks
 * University Press (inc. Oxford) Scholarship Online
 * Wright American Fiction
 * Wiley Online Library
