@@ -22,6 +22,7 @@ This script can currently check for access for the following platforms/vendors (
 * SAGE Research Methods Online 
 * ScienceDirect ebooks (Elsevier)
 * SerialsSolutions
+** '''Currently broken'''
 * SpringerLink 
 ** [[SpringerLink access checker logic|Details on access checker logic]]
 * Taylor & Francis ebooks
