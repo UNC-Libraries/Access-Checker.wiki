@@ -1,7 +1,10 @@
 This script can currently check for access for the following platforms/vendors (so far): 
 * Alexander Street Press
 ** Ebooks as well as streaming media titles
+* Al Manhal
 * Apabi
+* Brepols (brepolsonline.net)
+** Ebooks. Should also work for journals at the issue level
 * Cambridge University Press (including Cambridge Histories Online)
 * Columbia International Affairs Online
 * CRCnetBase ebooks
