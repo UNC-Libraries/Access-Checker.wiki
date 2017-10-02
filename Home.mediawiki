@@ -11,6 +11,7 @@ This script can currently check for access for the following platforms/vendors (
 * Criterion on Demand (streaming video platform)
 ** NOTE: My library no longer subscribes to this service, so I cannot vouch that this checker logic is up-to-date.
 * De Gruyter ebook platform
+* Digitalia ebooks
 * Duke University Press ebooks (on HighWire platform)
 * Early American Imprints (Readex)
 ** '''Use of this is not recommended''' unless you have a very small set of titles to check. Readex blocked the IP of the staff member who was running the checker across the collection and complained --- that's the first time this had happened. They said their tech staff would be willing to work with me to develop a method for checking that wouldn't raise flags on their end, but that has been low on my to-do list. 
@@ -21,11 +22,11 @@ This script can currently check for access for the following platforms/vendors (
 * LIterature ONline - LION (Proquest)
 * Oxford Bibliographies Online
 ** '''Use of this one is not recommended for large numbers of URLs''' -- because of the way OBO works, the link to each bibliography loads to full content of that bibliography in the HTML source, so it probably looks to OUP like abuse. It is on my list to re-write this one so that it just checks the HTML headers and can report 404s and DOI errors.'''
+* Oxford Handbooks Online
 * SAGE Knowledge
 * SAGE Research Methods Online 
 * ScienceDirect ebooks (Elsevier)
 * SerialsSolutions
-** '''Currently broken'''
 * SpringerLink 
 ** [[SpringerLink access checker logic|Details on access checker logic]]
 * Taylor & Francis ebooks
